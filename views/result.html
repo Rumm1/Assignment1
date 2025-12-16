@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Health Results</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card result-card">
+      <h1 id="result-title" style="background: linear-gradient(135deg, #2ecc71, #2ecc7199); background-clip: text; -webkit-background-clip: text; color: transparent; -webkit-text-fill-color: transparent;">
+        Health Report
+      </h1>
+      
+      <div id="metrics-container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 32px 0;">
+        <div class="metric" id="bmi-metric" style="background: linear-gradient(135deg, #2ecc7115, #2ecc7105);">
+          <div class="metric-info">
+            <div class="result-label">BMI Score</div>
+            <div class="result-value" id="bmi-value" style="color: #2ecc71">0.0</div>
+            <strong id="bmi-category" style="color: #2ecc71">Normal Weight</strong>
+          </div>
+        </div>
+        
+        <div class="metric" id="fat-metric" style="background: linear-gradient(135deg, #2ecc7115, #2ecc7105);">
+          <div class="metric-info">
+            <div class="result-label">Fat Index</div>
+            <div class="result-value" id="fat-value" style="color: #2ecc71">0.00</div>
+            <strong id="fat-status" style="color: #2ecc71">Healthy</strong>
+          </div>
+        </div>
+      </div>
+      
+      <div style="text-align: left; margin: 32px 0;">
+        <h3>Health Recommendations</h3>
+        <p id="description" style="margin: 16px 0; color: var(--gray);">Great! Maintain your healthy lifestyle</p>
+        
+        <ul class="tips-list" id="tips-list">
+          <li>Continue balanced diet and regular exercise</li>
+          <li>Stay hydrated with 2-3 liters of water daily</li>
+          <li>Get 7-8 hours of quality sleep each night</li>
+          <li>Manage stress through mindfulness or hobbies</li>
+        </ul>
+      </div>
+      
+      <div style="margin-top: 32px; padding-top: 24px; border-top: 2px solid var(--light);">
+        <p style="font-size: 0.9rem; color: var(--gray); margin-bottom: 16px;">
+          <strong>Disclaimer:</strong> These results are estimates. Individual health varies based on age, gender, muscle mass, and other factors.
+        </p>
+        
+        <div style="display: flex; gap: 16px; justify-content: center;">
+          <a href="/" class="btn" style="flex: 1; text-align: center;">
+            <span class="btn-text">Calculate Again</span>
+          </a>
+          
+          <button onclick="window.print()" class="btn" style="flex: 1; background: var(--gray);">
+            <span class="btn-text">Print Report</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer">
+      <p>Regular health checkups are important. Consult a healthcare professional for personalized advice.</p>
+    </div>
+  </div>
+  
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const values = document.querySelectorAll('.result-value');
+      values.forEach(value => {
+        value.style.animation = 'pulse 2s infinite';
+      });
+    });
+  </script>
+</body>
+</html>

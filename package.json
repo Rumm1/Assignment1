@@ -1,0 +1,17 @@
+{
+  "name": "bmi-node-project",
+  "version": "1.0.0",
+  "description": "Health Calculator with BMI and Fat Index",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.4",
+    "express": "^4.22.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
